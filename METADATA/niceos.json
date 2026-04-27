@@ -1,0 +1,97 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:lz4:lz4:*:*:*:*:*:*:*:*",
+      "reason": "github lz4/lz4"
+    }
+  ],
+  "dependencies_from_spec": {
+    "Requires": [
+      "lz4 = 1.10.0-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/lz4@1.10.0-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "e6c802290cda8e5d6fe00030bc155863d5d10ad3a862fd639112d7ed13057474",
+  "metadata_format": 2,
+  "package_dir": "lz4",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/lz4.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "lz4-1.10.0.tar.gz",
+        "gost12": "736ff343718558358cd0b48328103d968e680671f5f6c77a1cbdc7481c95b49a",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "lz4-1.10.0.tar.gz",
+        "remote_url": "https://github.com/lz4/lz4/archive/v1.10.0/lz4-1.10.0.tar.gz",
+        "sha256": "537512904744b35e232912055ccf8ec66d768639ff3abe5788d90d792ec5f48b",
+        "size": 387114,
+        "token": "https://github.com/lz4/lz4/archive/v1.10.0/lz4-1.10.0.tar.gz",
+        "wanted": "lz4-1.10.0.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.10.0-1",
+    "gost12": "363b9e1e6d4106682f960651f4556482f119548c2fcd03bd9fda348e2df8db5d",
+    "license": "BSD-2-Clause AND GPL-2.0-or-later",
+    "name_tag": "lz4",
+    "preprocessed_sha256": "c60c49f6a657ac2eb98b094c108f37bdc5cf26ea2a53226f89e952e89cbdc9dc",
+    "release": "1",
+    "sha256": "53707de758b10d30ec1e66c367e1c117411a0fde48547a63902f441420c40fe7",
+    "summary": "High-speed data compression library and utilities",
+    "url": "https://lz4.github.io/lz4",
+    "version": "1.10.0"
+  },
+  "upstream_hints": {
+    "github": [
+      "lz4/lz4"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "github.com",
+      "lz4.github.io"
+    ]
+  }
+}

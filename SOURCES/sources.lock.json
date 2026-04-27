@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "lz4-1.10.0.tar.gz",
+      "gost12": "736ff343718558358cd0b48328103d968e680671f5f6c77a1cbdc7481c95b49a",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "lz4-1.10.0.tar.gz",
+      "remote_url": "https://github.com/lz4/lz4/archive/v1.10.0/lz4-1.10.0.tar.gz",
+      "sha256": "537512904744b35e232912055ccf8ec66d768639ff3abe5788d90d792ec5f48b",
+      "size": 387114,
+      "token": "https://github.com/lz4/lz4/archive/v1.10.0/lz4-1.10.0.tar.gz",
+      "wanted": "lz4-1.10.0.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "lz4",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.10.0-1",
+    "name": "lz4",
+    "release": "1",
+    "version": "1.10.0"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "lz4.spec",
+    "gost12": "363b9e1e6d4106682f960651f4556482f119548c2fcd03bd9fda348e2df8db5d",
+    "preprocessed_sha256": "c60c49f6a657ac2eb98b094c108f37bdc5cf26ea2a53226f89e952e89cbdc9dc",
+    "sha256": "53707de758b10d30ec1e66c367e1c117411a0fde48547a63902f441420c40fe7"
+  }
+}

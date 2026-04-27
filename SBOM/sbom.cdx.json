@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://lz4.github.io/lz4"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-2-Clause AND GPL-2.0-or-later"
+          }
+        }
+      ],
+      "name": "lz4",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "lz4"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.10.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "53707de758b10d30ec1e66c367e1c117411a0fde48547a63902f441420c40fe7"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "e6c802290cda8e5d6fe00030bc155863d5d10ad3a862fd639112d7ed13057474"
+        }
+      ],
+      "purl": "pkg:rpm/lz4@1.10.0-1",
+      "type": "library",
+      "version": "1.10.0-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "537512904744b35e232912055ccf8ec66d768639ff3abe5788d90d792ec5f48b"
+        }
+      ],
+      "name": "lz4-1.10.0.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/lz4/lz4/archive/v1.10.0/lz4-1.10.0.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "lz4-1.10.0.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://lz4.github.io/lz4"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-2-Clause AND GPL-2.0-or-later"
+          }
+        }
+      ],
+      "name": "lz4",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "lz4"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.10.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "53707de758b10d30ec1e66c367e1c117411a0fde48547a63902f441420c40fe7"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "e6c802290cda8e5d6fe00030bc155863d5d10ad3a862fd639112d7ed13057474"
+        }
+      ],
+      "purl": "pkg:rpm/lz4@1.10.0-1",
+      "type": "library",
+      "version": "1.10.0-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
